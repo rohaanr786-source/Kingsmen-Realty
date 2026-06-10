@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Kingsmen Realty",
+  "description": "Premium luxury-oriented real estate brokerage lifecycle management app serving Delhi NCR and PAN India with specialized client, employee, and administrator portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
